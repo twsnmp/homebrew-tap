@@ -11,7 +11,7 @@ class Twsnmpneo < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.10.0/twsnmpneo_darwin_amd64.tar.gz"
-      sha256 "62f7eccf2a7f9d21716597576756c84452b7b83f62313fdbcea9f7ed45e2bc93"
+      sha256 "6d4b1b71bbf80e9f9e58c406ac86dc69dfb5a0edd64ed1d561aa9642568259ae"
 
       define_method(:install) do
         bin.install "twsnmpneo"
@@ -19,7 +19,7 @@ class Twsnmpneo < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.10.0/twsnmpneo_darwin_arm64.tar.gz"
-      sha256 "c5ec4d56b413786a3bea246698c3c0393486a1944a514ab93fc2f1c3a0cc4a42"
+      sha256 "8f49dc344aa0ff68d112eb24a55ff80ece86030caf11782fef1378a2c823b180"
 
       define_method(:install) do
         bin.install "twsnmpneo"
@@ -30,14 +30,14 @@ class Twsnmpneo < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.10.0/twsnmpneo_linux_amd64.tar.gz"
-      sha256 "e8217962eeec62dd71e385267e7523920ffb1aed8bd564977198305c4f545140"
+      sha256 "2f484c2214e0bdaec2341b7edc9483f29f822839023d0cb79009ac16cf51298b"
       define_method(:install) do
         bin.install "twsnmpneo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.10.0/twsnmpneo_linux_arm64.tar.gz"
-      sha256 "53fc89a92ed455cad971d8d2fbee18042b4d320d5a43806c67bb4f39320074ec"
+      sha256 "6e133286ec604aec7fa0ebee34f95b2006f5dc213fa38fc20ed99168bed23530"
       define_method(:install) do
         bin.install "twsnmpneo"
       end
