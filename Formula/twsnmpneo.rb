@@ -5,21 +5,21 @@
 class Twsnmpneo < Formula
   desc "TWSNMP NEO - The modern AI-native network management platform"
   homepage "https://github.com/twsnmp/twsnmpneo"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.11.0/twsnmpneo_darwin_amd64.tar.gz"
-      sha256 "78cee073913419e719c6332876c8d2fe33a83c0428129e350936aa0401163bef"
+      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.12.0/twsnmpneo_darwin_amd64.tar.gz"
+      sha256 "24b60323eee16375864c432e5026b8aea8f7162b6825faeced51f6f63d0d6934"
 
       define_method(:install) do
         bin.install "twsnmpneo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.11.0/twsnmpneo_darwin_arm64.tar.gz"
-      sha256 "4d03fc06c890bc0efa6a212cc95fb3efdc98396fdbd91312d88a330eee038054"
+      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.12.0/twsnmpneo_darwin_arm64.tar.gz"
+      sha256 "371b1cda6172e34663150dab05fe0dba037e0fae417e9533d52b5c2996022dc1"
 
       define_method(:install) do
         bin.install "twsnmpneo"
@@ -29,15 +29,15 @@ class Twsnmpneo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.11.0/twsnmpneo_linux_amd64.tar.gz"
-      sha256 "45792985246aa7c6a187b18de5812b0821084f76f1a08485175214e6a4a19761"
+      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.12.0/twsnmpneo_linux_amd64.tar.gz"
+      sha256 "2333093f2ebb5890bc296a28217c77af0e8c37741b73da30fc68b96ebb1a7149"
       define_method(:install) do
         bin.install "twsnmpneo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.11.0/twsnmpneo_linux_arm64.tar.gz"
-      sha256 "d47a12e2c8f7610e3483738598548a64e91dfe1ee087276b513d2fa62e41be53"
+      url "https://github.com/twsnmp/twsnmpneo/releases/download/v0.12.0/twsnmpneo_linux_arm64.tar.gz"
+      sha256 "3ac4bf76a6b9815625a5498b656357a2c819a985779e566754abd922e6661cdd"
       define_method(:install) do
         bin.install "twsnmpneo"
       end
